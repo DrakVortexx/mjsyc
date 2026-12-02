@@ -12,9 +12,11 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             margin: 0;
             flex-direction: column;
+            padding: 20px;
+            box-sizing: border-box;
         }
         .player-container {
             background: rgba(255, 255, 255, 0.1);
@@ -32,21 +34,24 @@
             letter-spacing: 1px;
             color: #00d2ff;
         }
-        .track-info {
+        .track-card {
             background: rgba(0, 0, 0, 0.2);
             padding: 15px;
             border-radius: 10px;
             margin-bottom: 20px;
         }
+        .track-card:last-of-type {
+            margin-bottom: 0;
+        }
         h2 {
             font-size: 20px;
-            margin: 0 0 5px 0;
+            margin: 0 0 12px 0;
             font-weight: 600;
         }
         p {
             color: #b0bec5;
             font-size: 14px;
-            margin: 0;
+            margin: 0 0 4px 0;
         }
         audio {
             width: 100%;
@@ -64,14 +69,21 @@
     <div class="player-container">
         <h1>Vortex Songs</h1>
         
-        <div class="track-info">
-            <p>Now Playing</p>
+        <div class="track-card">
+            <p>Track 1</p>
             <h2>The Poultry Heist</h2>
+            <audio controls src="song.mp3">
+                Your browser does not support the audio element.
+            </audio>
         </div>
 
-        <audio controls src="song.mp3">
-            Your browser does not support the audio element.
-        </audio>
+        <div class="track-card">
+            <p>Track 2</p>
+            <h2>Elvis Presley Stole My Mac</h2>
+            <audio controls src="song1.mp3">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
     </div>
 
     <footer>
